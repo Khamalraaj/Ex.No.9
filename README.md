@@ -91,7 +91,7 @@ The basic prompt was used to generate the initial superhero video.
 
 The final refined prompt was used to improve the superhero's appearance, costume details, glowing effects and cinematic environment.
 
-![Final Refined Output](outputs/final.gif)
+![Final Refined Output](./Superhero_transformation_and_fly…_b1e6b787.gif)
 
 ## COMPARISON BETWEEN ORIGINAL AND GENERATED VIDEO
 
