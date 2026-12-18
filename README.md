@@ -28,7 +28,7 @@ The main elements identified are:
 
 ### Original Reference Video
 
-
+![Original Reference](Superhero_flying_above_city_skyline_c5f64c27.gif)
 
 
 ## ALGORITHM
@@ -85,13 +85,13 @@ Generate a realistic 3D CGI video of a male superhero with curly black hair, blu
 
 The basic prompt was used to generate the initial superhero video.
 
-![Basic Prompt Output](outputs/basic.gif)
+![Basic Prompt Output](Superhero_transformation_and_fly…_b1e6b787.gif)
 
 ### 2. Final Refined Output
 
 The final refined prompt was used to improve the superhero's appearance, costume details, glowing effects and cinematic environment.
 
-![Final Refined Output](Superhero_transforming_and_flying_ad7fb133.gif)
+![Final Refined Output](Superhero_transformation_and_fly…_b1e6b787.gif)
 
 ## COMPARISON BETWEEN ORIGINAL AND GENERATED VIDEO
 
